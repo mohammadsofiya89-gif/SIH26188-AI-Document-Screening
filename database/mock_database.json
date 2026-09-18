@@ -1,0 +1,29 @@
+[
+    {
+        "document_type": "Aadhaar",
+        "document_number": "123456789012",
+        "name": "Demo User",
+        "date_of_birth": "01/01/2005",
+        "gender": "FEMALE"
+    },
+    {
+        "document_type": "Aadhaar",
+        "document_number": "987654321098",
+        "name": "Test Person",
+        "date_of_birth": "15/08/2004",
+        "gender": "MALE"
+    },
+    {
+        "document_type": "PAN",
+        "document_number": "ABCDE1234F",
+        "name": "Demo User",
+        "date_of_birth": "01/01/2005"
+    },
+    {
+        "document_type": "Passport",
+        "document_number": "A1234567",
+        "name": "Sample Person",
+        "date_of_birth": "20/05/2003",
+        "nationality": "INDIAN"
+    }
+]

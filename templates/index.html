@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AI Document Screening</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+
+<body>
+
+<div class="container">
+
+    <h1>AI-Based Fake Identity & Document Screening</h1>
+    <p class="subtitle">Upload your identity document for screening</p>
+
+    <div class="card">
+
+        <label for="documentType">Select Document Type</label>
+
+        <select id="documentType">
+            <option value="">-- Select --</option>
+            <option value="Aadhaar">Aadhaar Card</option>
+            <option value="PAN">PAN Card</option>
+            <option value="Passport">Passport</option>
+            <option value="ID">Other ID</option>
+        </select>
+
+        <label class="upload-box" for="fileInput">
+            <span>📄</span>
+            <h3>Upload Document</h3>
+            <p>JPG, PNG or PDF</p>
+        </label>
+
+        <input type="file"
+               id="fileInput"
+               accept=".jpg,.jpeg,.png,.pdf">
+
+        <div id="previewContainer" class="preview">
+            <h3>Document Preview</h3>
+            <img id="previewImage" alt="Document Preview">
+        </div>
+
+        <div class="controls">
+
+            <button id="rotateBtn">↻ Rotate</button>
+
+            <button id="resizeBtn">Resize</button>
+
+            <button id="checkBtn">Check Quality</button>
+
+        </div>
+
+        <p id="qualityMessage"></p>
+
+        <button id="uploadBtn" class="submit-btn">
+            Send to Backend
+        </button>
+
+        <p id="status"></p>
+        <div id="analysisResult" class="analysis-result" style="display: none;">
+
+    <h2>📊 Document Screening Result</h2>
+
+    <div class="result-item">
+        <strong>Risk Score:</strong>
+        <span id="riskScore">-</span>/100
+    </div>
+
+    <div class="result-item">
+        <strong>Risk Level:</strong>
+        <span id="riskLevel">-</span>
+    </div>
+    <h3>📄 Extracted Information</h3>
+
+<div class="result-item">
+    <strong>Name:</strong>
+    <span id="extractedName">-</span>
+</div>
+
+<div class="result-item">
+    <strong>Date of Birth:</strong>
+    <span id="extractedDob">-</span>
+</div>
+
+<div class="result-item">
+    <strong>Gender:</strong>
+    <span id="extractedGender">-</span>
+</div>
+
+<div class="result-item">
+    <strong>Document Number:</strong>
+    <span id="extractedDocumentNumber">-</span>
+</div>
+
+    <h3>⚠️ Suspicious Indicators</h3>
+    <ul id="anomaliesList"></ul>
+
+    <hr>
+
+    <h2>🔍 Identity Verification</h2>
+
+    <div class="result-item">
+        <strong>Verification Status:</strong>
+        <span id="verificationStatus">-</span>
+    </div>
+
+    <p id="verificationMessage"></p>
+
+    <h3>Verification Checks</h3>
+
+    <ul id="verificationChecks"></ul>
+
+    <h3>🔎 Identity Indicators</h3>
+    <ul id="verificationIndicators"></ul>
+
+</div>
+
+
+</div>
+
+    </div>
+
+</div>
+
+<script src="{{ url_for('static', filename='script.js') }}"></script>
+
+</body>
+</html>

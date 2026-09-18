@@ -1,0 +1,114 @@
+*style.css*                                                             * {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: #f2f5f9;
+}
+
+.container {
+    width: 90%;
+    max-width: 800px;
+    margin: 40px auto;
+    text-align: center;
+}
+
+h1 {
+    color: #1d3557;
+}
+
+.subtitle {
+    color: #666;
+}
+
+.card {
+    background: white;
+    padding: 30px;
+    margin-top: 25px;
+    border-radius: 12px;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+}
+
+label {
+    display: block;
+    text-align: left;
+    margin-top: 15px;
+    font-weight: bold;
+}
+
+select {
+    width: 100%;
+    padding: 12px;
+    margin-top: 8px;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+}
+
+.upload-box {
+    margin-top: 25px;
+    padding: 35px;
+    border: 2px dashed #457b9d;
+    border-radius: 10px;
+    text-align: center;
+    cursor: pointer;
+}
+
+.upload-box span {
+    font-size: 40px;
+}
+
+.upload-box h3 {
+    margin: 10px;
+}
+
+.upload-box p {
+    color: #777;
+}
+
+#fileInput {
+    display: none;
+}
+
+.preview {
+    display: none;
+    margin-top: 25px;
+}
+
+#previewImage {
+    max-width: 100%;
+    max-height: 400px;
+    border-radius: 8px;
+    border: 1px solid #ddd;
+    transition: transform 0.3s;
+}
+
+.controls {
+    margin-top: 20px;
+}
+
+button {
+    padding: 10px 18px;
+    margin: 5px;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+    background: #457b9d;
+    color: white;
+}
+
+button:hover {
+    opacity: 0.85;
+}
+
+.submit-btn {
+    width: 100%;
+    margin-top: 20px;
+    background: #1d3557;
+    font-size: 16px;
+}
+
+#qualityMessage {
+    font-weight: bold;
+}
